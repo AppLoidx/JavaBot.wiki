@@ -35,6 +35,7 @@
 `schedule -r 304 -l -p -1` - вывести занятия в аудитории 304 по четной неделе <br>
 `schedule -r 304` -- вывести все свободные промежутки времени в аудитории до с 08:20 - 23:00 <br>
 `schedule -r 304 -f 20` -- вывести все свободные промежутки времени в аудитории большие или равные 20 минутам <br>
+`schedule -r 304-305 -l -p -1` - вывести занятия в аудитории 304 и 305 по четной неделе <br>
 
 # Используемые модули:
 **ScheduleParser** - [github](https://github.com/AppLoidx/JavaBot/blob/master/src/main/java/core/modules/parser/ScheduleParser.java)
