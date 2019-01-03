@@ -1,1 +1,1 @@
-# Модуль FixedQueue
+# FixedQueue v1.0
