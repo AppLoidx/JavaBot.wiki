@@ -1,1 +1,1 @@
-# Модуль DatedQueue
+# DatedQueue v1.0
