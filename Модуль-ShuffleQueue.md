@@ -1,1 +1,1 @@
-# Модуль ShuffleQueue
+# ShuffleQueue v1.0
