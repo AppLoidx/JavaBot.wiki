@@ -55,7 +55,7 @@ c c c c c c c c c c c c c c c c c c c c c c
 010 clock a c c c
 ```
 Используя ассемблер ввести и выполнить программу, складывающую два числа
-```assembler
+```assembly
 asm
 ORG	010
 BEGIN:	CLA
@@ -72,7 +72,7 @@ X a DEAD w Y a BEEF w BEGIN a run
 s
 ```
 Используя ассемблер ввести и выполнить программу, которая раз в секунду увеличивает содержимое аккумулятора, а по запросу от ВУ1 выводит накопленное значение
-```
+```assembly
 asm run start
 ORG	010
 BEGIN:	CLA
