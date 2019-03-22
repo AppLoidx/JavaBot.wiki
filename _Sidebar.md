@@ -21,5 +21,5 @@ https://vk.com/club172998024)
 ### Модули
 * Queue
      * [[Модуль Queue]]
-     * [[ Супер класс Queue ]]
+     * [[ Cупер класс Queue ]]
      * [[Модуль SimpleQueue]]
