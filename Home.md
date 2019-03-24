@@ -1,4 +1,6 @@
-Welcome to the JavaBot wiki!
+# Welcome to the JavaBot wiki!
+
+![img](https://github.com/AppLoidx/JavaBot/blob/master/web-page/img/promo-img.jpg)
 
 Java Bot разработан как API, который поддерживает команды с ключами.<br>
 Основная его идея в простоте разработки прикладных программ, позволяющее пользователям самим добавлять команды, используя созданные библиотеки и модули, которые также могут дополняться самими пользователями.
