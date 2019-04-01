@@ -2,7 +2,7 @@
 
 |команда|значение|
 |-------|--------|
-|alias alias-name="command"|Добавление нового псевдонима, где alias-name - это псевдоним, command - команда|
+|alias `alias-name`="command"|Добавление нового псевдонима, где alias-name - это псевдоним, command - команда|
 |alias show|Показать все псевдонимы|
 |alias delete alias-name| Удалить псевдоним alias-name. Также можно использовать мульти-удаление|
 
