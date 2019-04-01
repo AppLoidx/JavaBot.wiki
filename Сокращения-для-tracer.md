@@ -80,5 +80,71 @@ c c c c c c c c c c c c c &cut
 
 ### Пример для трассировки четвертой лабораторной работы
 ```
-&18d-> f200, 31a2, 419f, 270b, 61a2, 31a2, f200, 41a1, 270b, f900, 41a2, 31a2, f200, 41a0, 270b, 41a2, 31a2, f000, 4444, 3333, 0000; &70b-> 0000, a712, b712, 671c, 9711, c718, 471c, 371b, f300, f600, 471b, 671d, cf0b, f200, 471c, cf0b, 0000, 0acb, 0099; 18d a s &c*50 &cut2 &generate
+session tracer
 ```
+```
+&18d-> f200, 31a2, 419f, 270b, 61a2, 31a2, f200, 41a1, 270b, f900, 41a2, 31a2, f200, 41a0, 270b, 41a2, 31a2, f000, 4444, 3333, 0000; &70b-> 0000, a712, b712, 671c, 9711, c718, 471c, 371b, f300, f600, 471b, 671d, cf0b, f200, 471c, cf0b, 0000, 0acb, 0099; 18d a s &c*50 &cut2 &generate &mnemonic
+```
+`&c*50` - 50 команд `continue` ; <br>
+`&cut2` - срезка по второму вхождению команды HLT во втором столбце; <br>
+`&generate` - генерация xls - документа; <br>
+`&mnemonic` - дополнительная запись мнемоники в документе; <br>
+### Ввод команды на ассемблере
+```
+session tracer
+```
+```
+asm
+```
+```
+ORG 18D 
+BEGIN: CLA 
+       MOV 31A2 
+       ADD 19F 
+       JSR 70B 
+       SUB 1A2 
+       MOV 1A2 
+       CLA 
+       ADD 1A1 
+       JSR 70B 
+       DEC 
+       ADD 1A2 
+       MOV 1A2 
+       CLA 
+       ADD 1A0 
+       JSR 70B 
+       ADD 1A2 
+       MOV 1A2 
+       HLT 
+       WORD ? 
+       WORD ? 
+       WORD ? 
+       WORD 0000 
+ORG 70B 
+PROG:  WORD 0000 
+       BMI 712 
+       BEQ 712 
+       SUB 71C 
+       BPL 711 
+       BR 718 
+       ADD 71C 
+       MOV 71B 
+       CLC 
+       ROL 
+       ADD 71B 
+       SUB 71D 
+       BR F0B 
+       CLA 
+       ADD 71C 
+       BR F0B 
+TEMP:  WORD 0000 
+CONST1: WORD 0ACB 
+CONST2: WORD 0099
+```
+```
+END
+```
+```
+&c*50 &cut &generate
+```
+Здесь нужно использовать `&cut` (не `&cut2`), так как до выполнения этой команды данные уже занесены.
