@@ -11,6 +11,7 @@ https://vk.com/club172998024)
 * [[команда timed command]]
 * [[команда Schedule]]
 * [[команда Alias]]
+* [[команда Keyboard]]
 * [[команда Session]]
      * [[ Режим tracer]]
          * [[Сокращения для tracer]]
