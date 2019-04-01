@@ -10,7 +10,7 @@ https://vk.com/club172998024)
      * [[команда Config]]
 * [[команда timed command]]
 * [[команда Schedule]]
-* [[команда Tess]]
+* [[команда Alias]]
 * [[команда Session]]
      * [[ Режим tracer]]
          * [[Сокращения для tracer]]
